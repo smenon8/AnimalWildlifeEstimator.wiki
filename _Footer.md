@@ -1,1 +1,1 @@
-Created by Sreejith Menon (smenon8@uic.edu) under the Pachy license.
+Created by Sreejith Menon (smenon8@uic.edu).

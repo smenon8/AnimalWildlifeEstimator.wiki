@@ -15,4 +15,14 @@ Both level 1 and level 2 bias will play an extremely important role in estimatin
 
 
 Apart from the bias towards species, bias due to other ecological or biological factor that influences the likelihood of an individual being photographed is also addressed in this project.    
-For instance, are babies more likely to be photographed than adults. Or are animals that look to the left more likely to be photographed than the animals that look right.     
+For instance, are babies more likely to be photographed than adults. Or are animals that look to the left more likely to be photographed than the animals that look right.    
+
+Below are the all kinds of bias analyses done in the scope of the project:
+* By species
+* By age of the animal
+* By sex of the animal
+* By quality of the animal in a given image 
+* By view point of the animal (also known as yaw)
+* By exemplar flag
+* By position in the amazon mechanical turk album (also known as *Position Bias*)
+* By geo-spatial location of the image (also known as *Location Bias*)

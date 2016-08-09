@@ -1,0 +1,3 @@
+### Current scope 
+
+### Future ideas
